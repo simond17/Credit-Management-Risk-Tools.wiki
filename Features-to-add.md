@@ -5,6 +5,9 @@ Here is a list of potential features for the package.
 
 # Data structure
 * Integrated data structure (defined target and features, already binned variable)
+1. Defined target and feature vectors
+2. date
+3. integrated train and test set, linked with date
 
 # Default inference
 * Default inference for declined financing demands
