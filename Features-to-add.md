@@ -1,8 +1,14 @@
 # Main features to add
 
 Here is a list of potential features for the package.
+## Preprocessing
 
-* Integrated data structure (defined target and features)
+* Integrated data structure (defined target and features, already binned variable)
 * Default inference for declined financing demands
-* WOE binning (variable discretisation)
-* Scorecard demand 
+* (automated) WOE binning (variable discretisation)
+* Other Binning
+
+## Model development
+
+* Scorecard development 
+* Shadow rating (for low default portfolio)
