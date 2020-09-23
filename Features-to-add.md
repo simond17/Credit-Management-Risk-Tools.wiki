@@ -16,16 +16,24 @@ Here is a list of potential features for the package.
 
 # Discretization
 * (automated) WOE binning (variable discretisation)
-* Other Binning
+* Other Binning techniques
 
 ## Model development
 
+# Model design tools
 * Automated segmentation research
 * Automated variable selection
+
+# Model types
 * Scorecard development
 * Shadow rating (for low default portfolio)
 
-## Backtesting
+## Regulatory backtesting tools
 
-* Vasicek
+# Discrimination power
+* Vasicek and wilcoxon
 * Auroc
+* Crystal ball (for shadow rating)
+
+# Population stability
+* Population stability index
