@@ -8,6 +8,7 @@ Here is a list of potential features for the package.
 1. Defined target and feature vectors
 2. date
 3. integrated train and test set, linked with date
+4. integrated segmentation
 
 # Default inference
 * Default inference for declined financing demands
