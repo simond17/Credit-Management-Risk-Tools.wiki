@@ -14,3 +14,6 @@ Here is a list of potential features for the package.
 * Shadow rating (for low default portfolio)
 
 ## Backtesting
+
+* Vasicek
+* Auroc
