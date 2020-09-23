@@ -1,4 +1,4 @@
-Here is a list of potential features for the package.
+Here is a list of potential features for the package. The priority would be to have one feature for each subsection from the preprocessing section and the model development section. Each subsection could be independant sets of methods. 
 
 # Preprocessing
 
