@@ -12,3 +12,5 @@ Here is a list of potential features for the package.
 
 * Scorecard development 
 * Shadow rating (for low default portfolio)
+
+## Backtesting
