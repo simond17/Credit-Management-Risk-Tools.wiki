@@ -10,7 +10,7 @@ Here is a list of potential features for the package. The priority would be to h
 4. integrated segmentation
 
 ## Default inference
-* Default inference for declined financing demands
+* Default inference for declined loan demands
 * Different inference type
 
 ## Discretization
