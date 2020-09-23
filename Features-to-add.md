@@ -27,6 +27,15 @@ Here is a list of potential features for the package. The priority would be to h
 * Scorecard development
 * Shadow rating (for low default portfolio)
 
+# Calibration grid and rating tools
+
+* Probability of defaut given score
+* Calibration tools
+* Caligration given certain cutoff points
+* Recalibration tools
+
+
+
 # Regulatory backtesting tools
 
 ## Discrimination power
