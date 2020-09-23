@@ -11,7 +11,7 @@ Here is a list of potential features for the package. The priority would be to h
 
 ## Default inference
 * Default inference for declined loan demands
-* Different inference type
+* A different inference type
 
 ## Discretization
 * (automated) WOE binning (variable discretisation)
